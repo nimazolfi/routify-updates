@@ -1,6 +1,7 @@
 {
   "latest_version_code": 4,
   "latest_version_name": "1.4.0",
-  "changelog": "• بهبود پایداری یادآورها و اسنوز\n• رفع باگ‌های جزئی و بهبود رابط کاربری",
-  "force_update": false
+  "force_update": false,
+  "changelog_fa": "• بهبود پایداری یادآورها و اسنوز\n• رفع باگ‌های جزئی و بهبود رابط کاربری",
+  "changelog_en": "• Improved reminder and snooze reliability\n• Bug fixes and UI polish"
 }
